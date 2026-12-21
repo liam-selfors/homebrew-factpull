@@ -1,0 +1,23 @@
+# Installs the formula from source on macOS and runs its test, on every pull
+# request that changes it (and on demand).
+name: Test formula
+
+on:
+  pull_request:
+    paths: ["Formula/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install and test
+        run: |
+          brew tap-new --no-git local/factpull-ci
+          cp Formula/factpull.rb "$(brew --repository)/Library/Taps/local/homebrew-factpull-ci/Formula/"
+          brew install --build-from-source local/factpull-ci/factpull
+          brew test local/factpull-ci/factpull
