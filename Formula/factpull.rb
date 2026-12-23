@@ -9,8 +9,8 @@
 class Factpull < Formula
   desc "Pull facts from any source into a working, queryable data model"
   homepage "https://github.com/liam-selfors/factpull"
-  url "https://files.pythonhosted.org/packages/5c/d2/5ea8bb458a680b43c1eb2175e44bb6b10266b01dd0febe2b341e8aae7ba0/factpull-0.1.0a3.tar.gz"
-  sha256 "c5f433afc31b249bb4ad698f7bd843fdf7ba80c3f38cb2ebbcef08074c543ce7"
+  url "https://files.pythonhosted.org/packages/be/ac/47a59c7fa9413ca1511fa56e166b1f5ea19961c564fb20d5cd9de9ead98d/factpull-0.1.0a5.tar.gz"
+  sha256 "3928ecf72b099a6ea3614bdb03ce99411de640e9193158ee2809636a54213a54"
   license "Apache-2.0"
 
   depends_on "python@3.14"
